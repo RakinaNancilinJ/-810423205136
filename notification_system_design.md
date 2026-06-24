@@ -44,3 +44,22 @@ Authorization: Bearer Token
 
 ## Real-Time Notifications
 WebSocket is used for instant notifications.
+
+## Stage 4
+
+### Mark All Notifications as Read
+
+Method: PUT
+
+Endpoint:
+/notifications/read-all
+
+Request:
+{
+  "studentId": 101
+}
+
+Response:
+{
+  "message": "All notifications marked as read"
+}
